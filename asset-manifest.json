@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/07-usepopcorn/static/css/main.39c5266b.css",
-    "main.js": "/07-usepopcorn/static/js/main.036ccda1.js",
+    "main.js": "/07-usepopcorn/static/js/main.9005849d.js",
     "index.html": "/07-usepopcorn/index.html",
     "main.39c5266b.css.map": "/07-usepopcorn/static/css/main.39c5266b.css.map",
-    "main.036ccda1.js.map": "/07-usepopcorn/static/js/main.036ccda1.js.map"
+    "main.9005849d.js.map": "/07-usepopcorn/static/js/main.9005849d.js.map"
   },
   "entrypoints": [
     "static/css/main.39c5266b.css",
-    "static/js/main.036ccda1.js"
+    "static/js/main.9005849d.js"
   ]
 }
